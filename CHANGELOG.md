@@ -28,3 +28,9 @@
 [Wingify Insights SDK v2.7.1] 
 ✨ What’s New
    •  Security Improvements, Bug fixes and Performance optimizations.
+
+
+[Wingify Insights SDK v2.7.2] 
+✨ What’s New
+   • Bug fixes and Performance optimizations.
+

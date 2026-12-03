@@ -1,7 +1,7 @@
 // swift-tools-version:5.3
 import PackageDescription
 
-let version = "2.7.1"
+let version = "2.7.2"
 
 let package = Package(
     name: "Wingify_Insights",
@@ -24,7 +24,7 @@ let package = Package(
         .binaryTarget(
             name: "Wingify_Insights",
             url: "https://github.com/wingify/wingify-mobile-insights-ios-artifacts/raw/\(version)/Wingify_Insights.xcframework.zip",
-            checksum: "c69ee00752ea1bdb65acc2e574528e66c95eca5432a21d4c3ab56410e1becb79")
+            checksum: "c9efa74bcc5c45ee8a407035dff88f6fc65f24c1d3a8f6fcf6b0b6b6f6eb83cc")
         
     ]
 )
