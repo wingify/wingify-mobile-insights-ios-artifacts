@@ -34,3 +34,9 @@
 ✨ What’s New
    • Bug fixes and Performance optimizations.
 
+
+[Wingify Insights SDK v2.7.5] 
+✨ What’s New
+   • Integration with Feature Experimentation SDK to support pre-segmentation based on survey response.
+
+
